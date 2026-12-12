@@ -37,3 +37,4 @@ sudheerv2006/nodejs-demo-app:latest
 
 ## GitHub Repository
 https://github.com/Vsudheer2006/nodejs-demo-app
+Jenkins automatic trigger test
