@@ -4,6 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
+                checkout scm
                 echo 'Source code checkout successful'
             }
         }
@@ -20,9 +21,15 @@ pipeline {
             }
         }
 
-        stage('Build') {
+        stage('Build Docker Image') {
             steps {
-                echo 'Build stage completed'
+                sh 'docker build -t nodejs-demo-app:v1 .'
+            }
+        }
+
+        stage('Build Complete') {
+            steps {
+                echo 'CI/CD Pipeline Completed Successfully!'
             }
         }
     }
